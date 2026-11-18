@@ -2,5 +2,10 @@
   {
     "package": "wan27",
     "url": "https://github.com/NotUsingGithub/wan27-r"
+  },
+  {
+    "package": "wan30",
+    "url": "https://github.com/NotUsingGithub/wan30-mcp",
+    "subdir": "packages/r"
   }
 ]
